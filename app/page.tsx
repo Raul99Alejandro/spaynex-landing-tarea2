@@ -1,5 +1,8 @@
 import { SiteHeader } from '@/components/SiteHeader';
 import { Hero } from '@/components/Hero';
+import { Features } from '@/components/Features';
+import { HowItWorks } from '@/components/HowItWorks';
+import { Metrics } from '@/components/Metrics';
 import { SiteFooter } from '@/components/SiteFooter';
 
 export default function Page() {
@@ -8,6 +11,9 @@ export default function Page() {
       <SiteHeader />
       <main id="contenido">
         <Hero />
+        <Features />
+        <HowItWorks />
+        <Metrics />
       </main>
       <SiteFooter />
     </>
