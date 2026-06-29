@@ -3,6 +3,8 @@ import { Hero } from '@/components/Hero';
 import { Features } from '@/components/Features';
 import { HowItWorks } from '@/components/HowItWorks';
 import { Metrics } from '@/components/Metrics';
+import { Developers } from '@/components/Developers';
+import { AccessCta } from '@/components/AccessCta';
 import { SiteFooter } from '@/components/SiteFooter';
 
 export default function Page() {
@@ -14,6 +16,8 @@ export default function Page() {
         <Features />
         <HowItWorks />
         <Metrics />
+        <Developers />
+        <AccessCta />
       </main>
       <SiteFooter />
     </>
